@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+openai-whisper
+torch
+transformers
+librosa
+numpy
+scikit-learn
+python-multipart
